@@ -95,7 +95,7 @@
         "html-to-text": "10.0.1",
         "http-cookie-agent": "8.0.0",
         "https-proxy-agent": "9.1.0",
-        "iconv-lite": "0.7.3",
+        "iconv-lite": "1.1.0",
         "imapflow": "1.7.6",
         "instagram-private-api": "1.46.1",
         "ioredis": "6.0.0",
